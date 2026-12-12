@@ -209,10 +209,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <!-- Galerie à gauche -->
         <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-12 gap-gutter-md">
           <div class="sm:col-span-2 flex sm:flex-col gap-gutter-sm order-2 sm:order-1">
-            <button type="button" onclick="selectPhoto(&#39;../../images/prod_robe_eglantier.jpg&#39;)" class="aspect-[3/4] rounded-md overflow-hidden border-2 border-light-primary bg-light-surface-container-low">
+            <button type="button" onclick="selectPhoto(this.querySelector('img').src)" class="aspect-[3/4] rounded-md overflow-hidden border-2 border-light-primary bg-light-surface-container-low">
               <img src="https://lh3.googleusercontent.com/aida/ALJJyrCaZ4E9-wNPsiyl86BBdE9wM5daXnz_rL0qNK4-H-oBRcdRgwCY49g43nOvCaJXpFmmU3ISmX9ROx73DAm7EG1wbtBO9pULPazGe4k0D2IXh8grQCrUcU3Lq6WS61o1unOzJIjbyg3rwYx1EXc3Dh6lUI8kWo2qlqvKYGAgeU3DatyhSh6x579VmPxKw5f1VGUrG1Ek8q1EqHbylmcsj4zi7c8JAYl0r2LFIz0VgjDjLQeA01q5EfpPZVjJvG0" alt="Robe Églantier vue complète" class="w-full h-full object-cover">
             </button>
-            <button type="button" onclick="selectPhoto(&#39;../../images/prod_robe_detail.jpg&#39;)" class="aspect-[3/4] rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low hover:border-gold-line">
+            <button type="button" onclick="selectPhoto(this.querySelector('img').src)" class="aspect-[3/4] rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low hover:border-gold-line">
               <img src="https://lh3.googleusercontent.com/aida/ALJJyrC2MjAKr1sBdPdW0gZCfrhanoNVnO1nJ2X8izaRT8yutg6-hLrLqHlNm0VfmrrDtUiwKWRU-AFolQD-PSehd_3ju69N66FOLFv52cNzRji22TigUHJUYG7UAnIopv_QQkHpG34g52lYixr-uxWUB8eB3gFFRJZXNpA3WArDSKCE26WIVjyFIZfNBjcJvnijPwT6fYd7CUE8YVztpPDt4MHCSXPTkm1m9taQ5mlA0lSbaqgCDqIDzuIf-EY" alt="Détail mousseline plissée et taille" class="w-full h-full object-cover">
             </button>
           </div>
